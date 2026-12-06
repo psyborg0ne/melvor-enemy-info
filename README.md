@@ -3,9 +3,9 @@
 
 | 💾 Downloads | 👤 Subscribers | 👍 Positive | 👎 Negative | % Positive | Rating |
 |------------|-------------|------------|------------|------------|--------|
-| 1707 | 518 | 13 | 0 | 100 | Very Positive |
+| 1718 | 524 | 13 | 0 | 100 | Very Positive |
 
-_Last updated: 2026-11-29 05:38 UTC_
+_Last updated: 2026-12-06 05:50 UTC_
 <!-- MODIO:END -->
 
 ### Melvor Enemy Info
